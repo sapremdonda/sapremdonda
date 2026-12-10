@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://dondasoftworks.com"><img src="https://img.shields.io/badge/Website-dondasoftworks.com-0b5a7c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://youtube.com/@dondasoftworks"><img src="https://img.shields.io/badge/YouTube-@dondasoftworks-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="mailto:support@dondasoftworks.com"><img src="https://img.shields.io/badge/Email-support@dondasoftworks.com-007AFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:ceo@dondasoftworks.com"><img src="https://img.shields.io/badge/Email-ceo@dondasoftworks.com-007AFF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
